@@ -18,7 +18,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({
   if (!item) return null;
 
   const whatsappMsg = encodeURIComponent(
-    `Hello Beyond Media! I saw the "${item.title}" project in your portfolio and would like similar creative work for my brand.`
+    `Hello Beyond Media 360! I saw the "${item.title}" project in your portfolio and would like similar creative work for my brand.`
   );
 
   return (
@@ -60,11 +60,11 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({
                 {item.categoryLabel}
               </span>
               <span className={`px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider backdrop-blur-md border ${
-                item.type === 'highlight' 
-                  ? 'bg-brand-red/20 border-brand-red/40 text-brand-red' 
-                  : item.type === 'sample' 
-                  ? 'bg-brand-gold/20 border-brand-gold/40 text-brand-gold' 
-                  : 'bg-white/10 border-white/20 text-neutral-300'
+                item.type === 'highlight'
+                  ? 'bg-brand-gold/15 border-brand-gold/40 text-brand-gold'
+                  : item.type === 'sample'
+                  ? 'bg-white/10 border-white/20 text-white'
+                  : 'bg-white/5 border-white/10 text-neutral-300'
               }`}>
                 {item.typeLabel}
               </span>
@@ -101,7 +101,7 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({
               {item.solution && (
                 <div className="p-4 rounded-xl bg-[#161616] border border-[#222222]">
                   <h4 className="text-xs font-bold uppercase tracking-wider text-brand-gold mb-1.5">
-                    The Beyond Media Solution
+                    The Beyond Media 360 Solution
                   </h4>
                   <p className="text-xs text-neutral-300 leading-relaxed">
                     {item.solution}

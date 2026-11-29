@@ -1,10 +1,10 @@
 import React from 'react';
-import { 
-  Instagram, 
-  Mail, 
-  Phone, 
-  MapPin, 
-  ArrowUpRight, 
+import {
+  Instagram,
+  Mail,
+  Phone,
+  MapPin,
+  ArrowUpRight,
   MessageCircle,
   ExternalLink,
   Heart
@@ -48,7 +48,7 @@ export const Footer: React.FC = () => {
               "{agencyConfig.tagline}"
             </p>
             <p className="text-neutral-400 text-xs sm:text-sm leading-relaxed max-w-md">
-              Beyond Media is a premier digital marketing agency dedicated to turning ambitious businesses into high-converting market leaders through bespoke branding, viral content, and high-ROI performance marketing.
+              Beyond Media 360 is a full-service digital marketing agency dedicated to turning ambitious businesses into high-converting market leaders through bespoke branding, viral content, and high-ROI performance marketing.
             </p>
 
             <div className="flex items-center gap-3 pt-2">
@@ -86,9 +86,9 @@ export const Footer: React.FC = () => {
               <div className="w-2.5 h-2.5 rounded-full bg-brand-red animate-pulse" />
               <div className="text-xs">
                 <span className="text-neutral-400">Official Instagram: </span>
-                <a 
-                  href={agencyConfig.instagramUrl} 
-                  target="_blank" 
+                <a
+                  href={agencyConfig.instagramUrl}
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="text-white font-bold hover:text-brand-red transition-colors inline-flex items-center gap-1 ml-1"
                 >
@@ -143,7 +143,7 @@ export const Footer: React.FC = () => {
               Get In Touch
             </h4>
             <div className="space-y-3 text-xs sm:text-sm">
-              <a 
+              <a
                 href={`mailto:${agencyConfig.email}`}
                 className="flex items-start gap-2.5 hover:text-white transition-colors"
               >
@@ -151,7 +151,7 @@ export const Footer: React.FC = () => {
                 <span>{agencyConfig.email}</span>
               </a>
 
-              <a 
+              <a
                 href={`https://wa.me/${agencyConfig.whatsappNumber}`}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -181,9 +181,9 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Credits & Copyright */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-neutral-400 gap-4">
-          <p>© {currentYear} Beyond Media. All rights reserved. Helping Brands Go Beyond.</p>
+          <p>© {currentYear} Beyond Media 360. All rights reserved. Helping Brands Go Beyond.</p>
           <div className="flex items-center gap-4">
-            <span>Branding • Content • Performance Marketing</span>
+            <span>Full-Service Digital Marketing Agency • Branding • Content • Performance Marketing</span>
             <span className="hidden sm:inline">•</span>
             <span className="flex items-center gap-1">
               Engineered with <Heart className="w-3 h-3 text-brand-red fill-brand-red inline" /> for Client Growth

@@ -1,14 +1,14 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { 
-  Send, 
-  MessageCircle, 
-  Instagram, 
-  Mail, 
-  CheckCircle2, 
-  Sparkles, 
-  AlertCircle, 
-  ArrowUpRight 
+import {
+  Send,
+  MessageCircle,
+  Instagram,
+  Mail,
+  CheckCircle2,
+  Sparkles,
+  AlertCircle,
+  ArrowUpRight
 } from 'lucide-react';
 import { SectionHeading } from '../common/SectionHeading';
 import { agencyConfig, servicesData } from '../../data/agencyData';
@@ -51,10 +51,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ prefilledService
   // Build WhatsApp inquiry link from current form fields
   const buildWhatsAppLink = () => {
     const text = encodeURIComponent(
-      `Hello Beyond Media! My name is ${formData.name || 'there'} from ${formData.businessName || 'my business'}.\n\n` +
+      `Hello Beyond Media 360! My name is ${formData.name || 'there'} from ${formData.businessName || 'my business'}.\n\n` +
       `Service: ${formData.serviceRequired}\n` +
       `Email: ${formData.email || 'N/A'}\n` +
-      `Project Brief: ${formData.projectDescription || 'I would like to scale my brand with Beyond Media.'}`
+      `Project Brief: ${formData.projectDescription || 'I would like to scale my brand with Beyond Media 360.'}`
     );
     return `https://wa.me/${agencyConfig.whatsappNumber}?text=${text}`;
   };
@@ -195,7 +195,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ prefilledService
                     Proposal Request Received!
                   </h3>
                   <p className="text-neutral-300 text-sm max-w-md mx-auto leading-relaxed">
-                    Thank you, <strong className="text-white">{formData.name}</strong>. A Beyond Media strategist will review your requirements for <strong className="text-brand-red">{formData.serviceRequired}</strong> and reach out to you within 24 hours.
+                    Thank you, <strong className="text-white">{formData.name}</strong>. A Beyond Media 360 strategist will review your requirements for <strong className="text-brand-red">{formData.serviceRequired}</strong> and reach out to you within 24 hours.
                   </p>
 
                   <div className="pt-6 flex flex-col sm:flex-row items-center justify-center gap-3">

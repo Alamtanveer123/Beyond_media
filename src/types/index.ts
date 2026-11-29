@@ -25,7 +25,7 @@ export interface ServiceItem {
   badge?: string;
 }
 
-export type ProjectCategory = 
+export type ProjectCategory =
   | 'All'
   | 'Social Media Designs'
   | 'Promotional Creatives'
@@ -58,6 +58,8 @@ export interface ClientHighlight {
   name: string;
   category: string;
   source: string;
+  location?: string;
+  logoUrl?: string;
   status: 'Profile Highlight' | 'Concept Initiative' | 'Sample Showcase';
   summary: string;
   deliverables: string[];

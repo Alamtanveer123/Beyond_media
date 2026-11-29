@@ -1,13 +1,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { 
-  Lightbulb, 
-  Target, 
-  MessageSquare, 
-  ShieldCheck, 
-  LineChart, 
-  Sliders, 
-  ArrowUpRight 
+import {
+  Lightbulb,
+  Target,
+  MessageSquare,
+  ShieldCheck,
+  LineChart,
+  Sliders,
+  ArrowUpRight
 } from 'lucide-react';
 import { SectionHeading } from '../common/SectionHeading';
 import { whyChooseUs } from '../../data/agencyData';
@@ -36,7 +36,7 @@ export const WhyBeyondMedia: React.FC<WhyBeyondMediaProps> = ({ onOpenConsultati
           badge="The Beyond Standard"
           badgeColor="red"
           title="Why Leading Brands Choose"
-          highlightText="Beyond Media."
+          highlightText="Beyond Media 360."
           subtitle="We blend bold creative vision with data-informed performance to build campaigns that convert attention into sustainable enterprise revenue."
         />
 
@@ -89,7 +89,7 @@ export const WhyBeyondMedia: React.FC<WhyBeyondMediaProps> = ({ onOpenConsultati
             onClick={onOpenConsultation}
             className="inline-flex items-center gap-2.5 px-8 py-4 rounded-2xl bg-brand-red hover:bg-brand-red-hover text-white text-sm sm:text-base font-bold tracking-wide shadow-red-glow transition-all"
           >
-            <span>Experience The Beyond Media Difference</span>
+            <span>Experience The Beyond Media 360 Difference</span>
             <ArrowUpRight className="w-4 h-4" />
           </button>
         </div>

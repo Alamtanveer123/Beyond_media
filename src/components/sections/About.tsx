@@ -1,13 +1,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { 
-  Sparkles, 
-  ArrowUpRight, 
-  Instagram, 
-  Target, 
-  Layers, 
-  TrendingUp, 
-  Award 
+import {
+  Sparkles,
+  ArrowUpRight,
+  Instagram,
+  Target,
+  Layers,
+  TrendingUp,
+  Award
 } from 'lucide-react';
 import { SectionHeading } from '../common/SectionHeading';
 import { agencyConfig } from '../../data/agencyData';
@@ -46,20 +46,20 @@ export const About: React.FC<AboutProps> = ({ onOpenConsultation }) => {
   ];
 
   return (
-    <section id="about" className="py-24 sm:py-32 bg-[#090909] relative overflow-hidden border-t border-[#181818]">
+    <section id="about" className="pt-20 sm:pt-28 pb-12 sm:pb-16 bg-[#090909] relative overflow-hidden border-t border-[#181818]">
       {/* Background radial accent */}
       <div className="absolute top-1/2 left-0 w-96 h-96 bg-brand-red/10 blur-[130px] rounded-full pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <SectionHeading
-          badge="About Beyond Media"
+          badge="About Beyond Media 360"
           badgeColor="red"
           title="Engineered For Brands Ready To"
           highlightText="Break The Mold."
-          subtitle="Beyond Media is a modern digital marketing agency built on one core conviction: great creative and ruthless performance marketing must work together."
+          subtitle="Beyond Media 360 is a full-service digital marketing agency built on one core conviction: great creative and ruthless performance marketing must work together."
         />
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-20">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-8 sm:mb-10">
           {/* Left Narrative Column */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -78,7 +78,7 @@ export const About: React.FC<AboutProps> = ({ onOpenConsultation }) => {
             </p>
 
             <p>
-              At <strong className="text-white">Beyond Media</strong>, we bridge the gap between creative artistry and commercial conversion. Rooted in our visual identity of Matte Black, Bold Red, and Refined Gold, our creative studio delivers scroll-stopping content while our performance team builds scalable client acquisition funnels.
+              At <strong className="text-white">Beyond Media 360</strong>, we bridge the gap between creative artistry and commercial conversion. Rooted in our visual identity of Matte Black, Bold Red, and Refined Gold, our creative studio delivers scroll-stopping content while our performance team builds scalable client acquisition funnels.
             </p>
 
             {/* Instagram Reference Pill Box */}
@@ -107,9 +107,9 @@ export const About: React.FC<AboutProps> = ({ onOpenConsultation }) => {
             <div className="pt-2 flex flex-col sm:flex-row gap-4">
               <button
                 onClick={onOpenConsultation}
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-brand-red hover:bg-brand-red-hover text-white text-sm font-bold tracking-wide shadow-red-glow transition-all"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-brand-red hover:bg-brand-red-hover text-white text-sm font-bold tracking-wider uppercase shadow-red-glow transition-all"
               >
-                <span>Partner With Beyond Media</span>
+                <span>LET'S BUILD</span>
                 <ArrowUpRight className="w-4 h-4" />
               </button>
             </div>
@@ -135,8 +135,12 @@ export const About: React.FC<AboutProps> = ({ onOpenConsultation }) => {
                     The Beyond Advantage
                   </h4>
                 </div>
-                <div className="w-10 h-10 rounded-xl bg-[#080808] border border-brand-gold/40 flex items-center justify-center text-brand-gold font-bold text-xs">
-                  BM
+                <div className="w-12 h-10 rounded-xl bg-[#080808] border border-brand-gold/40 flex items-center justify-center p-1.5 shadow-gold-glow/20">
+                  <img
+                    src="/images/beyond-media-monogram.png"
+                    alt="BM"
+                    className="h-full w-auto object-contain"
+                  />
                 </div>
               </div>
 

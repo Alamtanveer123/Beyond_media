@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { 
-  ArrowUpRight, 
-  ExternalLink, 
-  Info, 
+import {
+  ArrowUpRight,
+  ExternalLink,
+  Info,
   Eye,
   Instagram
 } from 'lucide-react';
@@ -105,12 +105,12 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({
               >
                 <div>
                   {/* Visual Artwork Card Top */}
-                  <div 
+                  <div
                     onClick={() => onSelectItem(item)}
                     className={`relative w-full h-56 sm:h-64 bg-gradient-to-br ${item.previewGradient} p-5 flex flex-col justify-between overflow-hidden cursor-pointer`}
                   >
                     <div className="absolute inset-0 bg-grid-pattern opacity-25" />
-                    
+
                     {/* Hover Overlay */}
                     <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-2 backdrop-blur-sm z-20">
                       <span className="px-4 py-2 rounded-xl bg-brand-red text-white text-xs font-bold flex items-center gap-1.5 shadow-lg">
@@ -125,11 +125,11 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({
                         {item.categoryLabel}
                       </span>
                       <span className={`px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider backdrop-blur-md border ${
-                        item.type === 'highlight' 
-                          ? 'bg-brand-red/20 border-brand-red/40 text-brand-red' 
-                          : item.type === 'sample' 
-                          ? 'bg-brand-gold/20 border-brand-gold/40 text-brand-gold' 
-                          : 'bg-white/10 border-white/20 text-neutral-300'
+                        item.type === 'highlight'
+                          ? 'bg-brand-gold/15 border-brand-gold/40 text-brand-gold'
+                          : item.type === 'sample'
+                          ? 'bg-white/10 border-white/20 text-white'
+                          : 'bg-white/5 border-white/10 text-neutral-300'
                       }`}>
                         {item.typeLabel}
                       </span>
@@ -166,7 +166,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({
                       {item.clientOrBrand}
                     </div>
 
-                    <h3 
+                    <h3
                       onClick={() => onSelectItem(item)}
                       className="font-display font-extrabold text-xl text-white mb-2.5 group-hover:text-brand-red transition-colors cursor-pointer"
                     >

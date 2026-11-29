@@ -68,7 +68,7 @@ export const App: React.FC = () => {
           onInquireDirect={(projectName) => scrollToContact(projectName)}
         />
 
-        {/* 5. Client & Project Highlights (DPS & Green Natura) */}
+        {/* 5. Client & Project Highlights (DPS Main Profile & Green Nature) */}
         <ClientHighlightsSection
           onOpenConsultation={() => scrollToContact()}
         />

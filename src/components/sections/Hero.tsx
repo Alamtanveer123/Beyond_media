@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { 
-  ArrowUpRight, 
-  Sparkles, 
-  ChevronRight, 
+import {
+  ArrowUpRight,
+  Sparkles,
+  ChevronRight,
   Flame,
   Rocket,
   Store,
@@ -39,7 +39,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreWork, onOpenConsultation })
     <section className="relative min-h-screen pt-28 pb-20 flex flex-col justify-center overflow-hidden bg-[#080808]">
       {/* Dynamic Background Atmosphere */}
       <div className="absolute inset-0 bg-grid-pattern opacity-25 pointer-events-none" />
-      
+
       {/* Top subtle red glow orb */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[550px] sm:w-[750px] h-[350px] bg-gradient-to-tr from-brand-red/20 via-brand-red/10 to-transparent blur-[120px] rounded-full pointer-events-none" />
 
@@ -60,9 +60,9 @@ export const Hero: React.FC<HeroProps> = ({ onExploreWork, onOpenConsultation })
               Official Agency
             </span>
             <span className="text-neutral-500">•</span>
-            <a 
-              href={agencyConfig.instagramUrl} 
-              target="_blank" 
+            <a
+              href={agencyConfig.instagramUrl}
+              target="_blank"
               rel="noopener noreferrer"
               className="text-xs font-semibold text-neutral-300 hover:text-white transition-colors flex items-center gap-1"
             >
@@ -88,10 +88,10 @@ export const Hero: React.FC<HeroProps> = ({ onExploreWork, onOpenConsultation })
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.15 }}
-            className="font-display font-black text-4xl sm:text-6xl md:text-7xl lg:text-8xl text-white tracking-tight leading-[1.05]"
+            className="font-display font-black text-3xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl text-white tracking-tight leading-[1.1] sm:whitespace-nowrap"
           >
-            Helping Brands <br />
-            <span className="relative inline-block mt-2">
+            Helping Brands{' '}
+            <span className="relative inline-block mt-1 sm:mt-0">
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-red via-red-500 to-brand-gold">
                 Go Beyond.
               </span>
@@ -100,7 +100,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreWork, onOpenConsultation })
                 initial={{ width: 0 }}
                 animate={{ width: '100%' }}
                 transition={{ duration: 1, delay: 0.8 }}
-                className="absolute -bottom-2 left-0 h-1 sm:h-1.5 bg-gradient-to-r from-brand-red to-brand-gold rounded-full"
+                className="absolute -bottom-1 sm:-bottom-2 left-0 h-1 sm:h-1.5 bg-gradient-to-r from-brand-red to-brand-gold rounded-full"
               />
             </span>
           </motion.h1>
@@ -110,7 +110,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreWork, onOpenConsultation })
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="mt-6 sm:mt-8 text-lg sm:text-xl md:text-2xl text-neutral-300 font-normal max-w-3xl mx-auto leading-relaxed"
+            className="mt-6 sm:mt-8 text-base sm:text-lg md:text-xl text-neutral-300 font-normal max-w-3xl mx-auto leading-relaxed"
           >
             {agencyConfig.subTagline}
           </motion.p>
@@ -124,9 +124,9 @@ export const Hero: React.FC<HeroProps> = ({ onExploreWork, onOpenConsultation })
           >
             <button
               onClick={onOpenConsultation}
-              className="w-full sm:w-auto px-8 py-4 rounded-2xl bg-brand-red hover:bg-brand-red-hover text-white text-base font-extrabold tracking-wide flex items-center justify-center gap-2.5 shadow-red-glow hover:shadow-red-glow-lg transition-all duration-300 group"
+              className="w-full sm:w-auto px-8 py-4 rounded-2xl bg-brand-red hover:bg-brand-red-hover text-white text-base font-extrabold tracking-wide flex items-center justify-center gap-2.5 shadow-red-glow hover:shadow-red-glow-lg transition-all duration-300 group uppercase"
             >
-              <span>Let's Build Your Brand</span>
+              <span>Let's Build</span>
               <ArrowUpRight className="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
             </button>
 
@@ -145,69 +145,37 @@ export const Hero: React.FC<HeroProps> = ({ onExploreWork, onOpenConsultation })
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.9, delay: 0.6 }}
-          className="my-14 sm:my-16 max-w-3xl mx-auto"
+          className="my-12 sm:my-16 max-w-3xl mx-auto"
         >
-          <div className="relative p-6 sm:p-8 rounded-3xl bg-surface/80 border border-surface-border shadow-2xl backdrop-blur-xl overflow-hidden flex flex-col sm:flex-row items-center justify-between gap-6">
-            <div className="flex items-center gap-4">
-              <div className="relative w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-[#080808] border-2 border-brand-gold/60 p-2.5 shadow-gold-glow flex items-center justify-center shrink-0">
-                <svg viewBox="0 0 100 100" fill="none" className="w-full h-full">
-                  <path 
-                    d="M26 22H54C63.9411 22 72 30.0589 72 40C72 46.0645 68.9959 51.4262 64.3905 54.6853C70.218 57.9579 74 64.2731 74 71C74 81.4934 65.4934 90 55 90H26V22Z" 
-                    fill="url(#heroGold)" 
-                    fillOpacity="0.2" 
-                    stroke="url(#heroGold)" 
-                    strokeWidth="4"
-                  />
-                  <path 
-                    d="M38 34H52C56.4183 34 60 37.5817 60 42C60 46.4183 56.4183 50 52 50H38V34Z" 
-                    fill="#080808" 
-                    stroke="url(#heroGold)" 
-                    strokeWidth="3.5"
-                  />
-                  <path 
-                    d="M38 60H54C58.4183 60 62 63.5817 62 68C62 72.4183 58.4183 76 54 76H38V60Z" 
-                    fill="#080808" 
-                    stroke="url(#heroGold)" 
-                    strokeWidth="3.5"
-                  />
-                  <path 
-                    d="M70 18L88 6M88 6H76M88 6V18" 
-                    stroke="#E50920" 
-                    strokeWidth="5" 
-                    strokeLinecap="round" 
-                    strokeLinejoin="round"
-                  />
-                  <circle cx="88" cy="6" r="4" fill="#E50920" className="animate-ping" />
-                  <defs>
-                    <linearGradient id="heroGold" x1="26" y1="22" x2="74" y2="90" gradientUnits="userSpaceOnUse">
-                      <stop stopColor="#DFC16C"/>
-                      <stop offset="0.5" stopColor="#C5A44D"/>
-                      <stop offset="1" stopColor="#8A7030"/>
-                    </linearGradient>
-                  </defs>
-                </svg>
+          <div className="relative p-5 sm:p-7 rounded-3xl bg-surface/80 border border-surface-border shadow-2xl backdrop-blur-xl overflow-hidden flex flex-col sm:flex-row items-center justify-between gap-5 sm:gap-6">
+            <div className="flex items-center gap-4 w-full sm:w-auto">
+              <div className="relative w-20 h-14 sm:w-24 sm:h-16 rounded-2xl bg-[#080808] border border-brand-gold/40 p-2 shadow-gold-glow/20 flex items-center justify-center shrink-0">
+                <img
+                  src="/images/beyond-media-monogram.png"
+                  alt="Beyond Media 360 Golden Monogram"
+                  className="h-full w-auto object-contain drop-shadow-[0_0_10px_rgba(197,164,77,0.4)]"
+                />
               </div>
 
               <div>
-                <div className="flex items-center gap-2">
-                  <h3 className="text-xl sm:text-2xl font-display font-extrabold text-white">
-                    BEYOND MEDIA
+                <div className="flex flex-wrap sm:flex-nowrap items-center gap-2">
+                  <h3 className="text-lg sm:text-xl font-display font-extrabold text-white whitespace-nowrap">
+                    BEYOND MEDIA <span className="text-brand-red">360</span>
                   </h3>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-brand-gold/15 text-brand-gold border border-brand-gold/30">
+                  <span className="px-2.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-brand-gold/15 text-brand-gold border border-brand-gold/30 whitespace-nowrap">
                     Official Identity
                   </span>
                 </div>
                 <p className="text-xs sm:text-sm text-neutral-400 mt-1">
-                  Matte Black • Bold Red • Elegant Gold. Precision-built to drive client acquisition.
+                  Full-Service Digital Marketing Agency • Branding • Content • Performance Marketing
                 </p>
               </div>
             </div>
 
-            <div className="w-full sm:w-auto flex sm:flex-col items-center justify-between sm:items-end gap-2 text-right">
-              <span className="text-xs text-neutral-400">Status</span>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold">
-                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                Accepting New Clients
+            <div className="w-full sm:w-auto flex items-center justify-start sm:justify-end shrink-0">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold whitespace-nowrap">
+                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" />
+                <span>Accepting New Clients</span>
               </div>
             </div>
           </div>
@@ -254,7 +222,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreWork, onOpenConsultation })
                 Tailored Solutions For Your Industry
               </div>
               <h3 className="text-lg sm:text-xl font-display font-bold text-white">
-                How Beyond Media Scales Your Specific Business:
+                How Beyond Media 360 Scales Your Specific Business:
               </h3>
             </div>
             <span className="text-xs text-neutral-400">

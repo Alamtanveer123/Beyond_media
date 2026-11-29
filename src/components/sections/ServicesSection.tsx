@@ -1,18 +1,18 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { 
-  Search, 
-  Share2, 
-  FileText, 
-  Target, 
-  Mail, 
-  BarChart3, 
-  Palette, 
-  Video, 
-  Globe, 
-  ArrowUpRight, 
-  CheckCircle2, 
-  Sparkles 
+import {
+  Search,
+  Share2,
+  FileText,
+  Target,
+  Mail,
+  BarChart3,
+  Palette,
+  Video,
+  Globe,
+  ArrowUpRight,
+  CheckCircle2,
+  Sparkles
 } from 'lucide-react';
 import { SectionHeading } from '../common/SectionHeading';
 import { servicesData } from '../../data/agencyData';
@@ -42,7 +42,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
   };
 
   return (
-    <section id="services" className="py-24 sm:py-32 bg-[#080808] relative overflow-hidden">
+    <section id="services" className="pt-10 sm:pt-14 pb-20 sm:pb-28 bg-[#080808] relative overflow-hidden">
       {/* Background ambient lighting */}
       <div className="absolute top-1/3 right-0 w-[500px] h-[500px] bg-brand-red/10 blur-[140px] rounded-full pointer-events-none" />
 

@@ -7,81 +7,74 @@ interface LogoProps {
   showText?: boolean;
 }
 
-export const Logo: React.FC<LogoProps> = ({ 
-  className = '', 
-  size = 'md', 
-  showText = true 
+export const Logo: React.FC<LogoProps> = ({
+  className = '',
+  size = 'md',
+  showText = true
 }) => {
   const sizeMap = {
-    sm: { icon: 'w-7 h-7', text: 'text-lg', sub: 'text-[9px]' },
-    md: { icon: 'w-9 h-9', text: 'text-xl', sub: 'text-[10px]' },
-    lg: { icon: 'w-12 h-12', text: 'text-2xl', sub: 'text-xs' },
-    xl: { icon: 'w-16 h-16', text: 'text-3xl', sub: 'text-sm' },
+    sm: {
+      img: 'h-6 sm:h-7',
+      text: 'text-sm sm:text-base',
+      badge: 'text-[9px] px-1 py-0.2',
+      sub: 'text-[8px] sm:text-[9px]'
+    },
+    md: {
+      img: 'h-7 sm:h-8 md:h-9',
+      text: 'text-base sm:text-lg md:text-xl',
+      badge: 'text-[10px] px-1.5 py-0.5',
+      sub: 'text-[9px] sm:text-[10px]'
+    },
+    lg: {
+      img: 'h-10 sm:h-12',
+      text: 'text-xl sm:text-2xl',
+      badge: 'text-xs px-2 py-0.5',
+      sub: 'text-[10px] sm:text-xs'
+    },
+    xl: {
+      img: 'h-14 sm:h-16',
+      text: 'text-2xl sm:text-3xl',
+      badge: 'text-sm px-2.5 py-1',
+      sub: 'text-xs sm:text-sm'
+    },
   };
 
   const currentSize = sizeMap[size];
 
   return (
-    <a href="#" className={`flex items-center gap-3 group select-none ${className}`}>
-      {/* Black & Gold Logo Emblem */}
-      <motion.div 
-        whileHover={{ scale: 1.05, rotate: 2 }}
+    <a href="#" className={`inline-flex items-center gap-2.5 sm:gap-3 group select-none text-left ${className}`}>
+      {/* Original Golden BM Monogram Logo provided by the client */}
+      <motion.div
+        whileHover={{ scale: 1.04 }}
         whileTap={{ scale: 0.96 }}
-        className={`relative ${currentSize.icon} rounded-xl bg-[#080808] border border-brand-gold/40 flex items-center justify-center p-1.5 shadow-gold-glow/20 group-hover:border-brand-red group-hover:shadow-red-glow/40 transition-all duration-300`}
+        className="relative shrink-0 flex items-center justify-center transition-transform duration-300"
       >
-        <svg viewBox="0 0 100 100" fill="none" className="w-full h-full">
-          {/* Gold 'B' Monogram */}
-          <path 
-            d="M26 22H54C63.9411 22 72 30.0589 72 40C72 46.0645 68.9959 51.4262 64.3905 54.6853C70.218 57.9579 74 64.2731 74 71C74 81.4934 65.4934 90 55 90H26V22Z" 
-            fill="url(#logoGoldGrad)" 
-            fillOpacity="0.15" 
-            stroke="url(#logoGoldGrad)" 
-            strokeWidth="4"
-          />
-          <path 
-            d="M38 34H52C56.4183 34 60 37.5817 60 42C60 46.4183 56.4183 50 52 50H38V34Z" 
-            fill="#080808" 
-            stroke="url(#logoGoldGrad)" 
-            strokeWidth="3.5"
-          />
-          <path 
-            d="M38 60H54C58.4183 60 62 63.5817 62 68C62 72.4183 58.4183 76 54 76H38V60Z" 
-            fill="#080808" 
-            stroke="url(#logoGoldGrad)" 
-            strokeWidth="3.5"
-          />
-          {/* Bold Red Ascending Vector (Go Beyond) */}
-          <path 
-            d="M70 18L88 6M88 6H76M88 6V18" 
-            stroke="#E50920" 
-            strokeWidth="5" 
-            strokeLinecap="round" 
-            strokeLinejoin="round"
-          />
-          <circle cx="88" cy="6" r="4" fill="#E50920" className="animate-pulse" />
-          <defs>
-            <linearGradient id="logoGoldGrad" x1="26" y1="22" x2="74" y2="90" gradientUnits="userSpaceOnUse">
-              <stop stopColor="#DFC16C"/>
-              <stop offset="0.5" stopColor="#C5A44D"/>
-              <stop offset="1" stopColor="#8A7030"/>
-            </linearGradient>
-          </defs>
-        </svg>
+        <img
+          src="/images/beyond-media-monogram.png"
+          alt="Beyond Media 360 Golden Monogram"
+          className={`${currentSize.img} w-auto object-contain drop-shadow-[0_0_12px_rgba(197,164,77,0.35)] group-hover:drop-shadow-[0_0_16px_rgba(229,9,32,0.4)] transition-all duration-300`}
+          loading="eager"
+        />
       </motion.div>
 
-      {/* Brand Logotype Typography */}
+      {/* Brand Logotype Typography: BEYOND MEDIA 360 */}
       {showText && (
-        <div className="flex flex-col">
-          <div className="flex items-center gap-1.5">
-            <span className={`font-display font-extrabold tracking-wider text-white ${currentSize.text} leading-none`}>
+        <div className="flex flex-col justify-center">
+          <div className="flex items-center gap-1 sm:gap-1.5 leading-none">
+            <span className={`font-display font-extrabold tracking-wider text-white ${currentSize.text}`}>
               BEYOND
             </span>
-            <span className={`font-display font-bold tracking-widest text-brand-red ${currentSize.text} leading-none`}>
+            <span className={`font-display font-extrabold tracking-wider text-white ${currentSize.text}`}>
               MEDIA
             </span>
+            {/* Clean typographic 360 badge/element */}
+            <span className={`font-display font-black tracking-tight text-brand-red ml-0.5 drop-shadow-[0_0_10px_rgba(229,9,32,0.4)] ${currentSize.text}`}>
+              360
+            </span>
           </div>
-          <span className={`font-sans tracking-[0.25em] text-neutral-400 uppercase font-semibold ${currentSize.sub} mt-0.5 group-hover:text-brand-gold transition-colors duration-300`}>
-            Agency
+
+          <span className={`font-sans tracking-[0.18em] sm:tracking-[0.22em] text-neutral-400 uppercase font-semibold ${currentSize.sub} mt-0.5 sm:mt-1 group-hover:text-brand-gold transition-colors duration-300 whitespace-nowrap`}>
+            Full-Service Digital Marketing Agency
           </span>
         </div>
       )}

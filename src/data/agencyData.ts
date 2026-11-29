@@ -1,12 +1,12 @@
-import { 
-  AgencyConfig, 
-  ServiceItem, 
-  PortfolioItem, 
-  ClientHighlight, 
-  WhyChooseUsItem, 
-  ProcessStep, 
+import {
+  AgencyConfig,
+  ServiceItem,
+  PortfolioItem,
+  ClientHighlight,
+  WhyChooseUsItem,
+  ProcessStep,
   TeamMember,
-  TargetAudience 
+  TargetAudience
 } from '../types';
 
 /**
@@ -14,15 +14,15 @@ import {
  * All agency contact channels, social handles and settings are managed here.
  */
 export const agencyConfig: AgencyConfig = {
-  name: "Beyond Media",
+  name: "Beyond Media 360",
   tagline: "Helping Brands Go Beyond.",
   subTagline: "We build brands, create engaging content and deliver strategic digital marketing solutions that help businesses grow.",
-  bio: "Branding • Content • Performance Marketing",
+  bio: "Full-Service Digital Marketing Agency",
   instagramHandle: "@beyondmedia.inn",
-  instagramUrl: "https://www.instagram.com/beyondmedia.inn/",
-  whatsappNumber: "919999999999", // Replace with agency's official WhatsApp number
-  whatsappDisplay: "+91 99999 99999",
-  email: "contact@beyondmedia.inn", // Official contact email
+  instagramUrl: "https://www.instagram.com/beyondmedia.inn/?hl=en",
+  whatsappNumber: "916390627254", // Official WhatsApp number
+  whatsappDisplay: "+91 6390627254",
+  email: "beyondmedia6@gmail.com", // Official contact email
   location: "New Delhi, India (Serving Global Brands)",
   officeHours: "Mon - Sat: 10:00 AM - 7:00 PM IST",
   availableForProjects: true
@@ -293,39 +293,39 @@ export const servicesData: ServiceItem[] = [
 export const portfolioData: PortfolioItem[] = [
   {
     id: "proj-dps",
-    title: "DPS Creative Concept & Academic Campaign",
+    title: "DPS Main Profile — Academic Campaign Suite",
     category: "Promotional Creatives",
     categoryLabel: "Promotional Creatives",
     type: "highlight",
-    typeLabel: "Profile Highlight Concept",
-    clientOrBrand: "DPS (Highlight Reference)",
-    description: "High-impact educational admission campaign concept and social promotional creative suite referenced from Beyond Media's official Instagram highlights.",
+    typeLabel: "DPS Main Profile",
+    clientOrBrand: "DPS Main Profile",
+    description: "High-impact educational admission campaign concept and social promotional creative suite referenced from Beyond Media 360's official Instagram highlights.",
     challenge: "Engaging modern parents and prospective students amidst a crowded educational landscape while maintaining academic prestige.",
     solution: "Bold typography hierarchy, vibrant contrast, concise value propositions on excellence, infrastructure, and holistic development.",
     impact: "Showcases structured educational creative direction with clear admission inquiry call-to-actions.",
     tags: ["Academic Branding", "Social Ad Banner", "Admission Campaign", "Typography"],
     aspectRatio: "square",
     featured: true,
-    colors: ["#E50920", "#080808", "#C5A44D"],
-    previewGradient: "from-red-950 via-neutral-900 to-black"
+    colors: ["#C5A44D", "#080808", "#FFFFFF"],
+    previewGradient: "from-[#1c1c1c] via-[#121212] to-black"
   },
   {
-    id: "proj-green-natura",
-    title: "Green Natura Social & Organic Identity",
+    id: "proj-green-nature",
+    title: "Green Nature — Organic Brand & Social Suite",
     category: "Social Media Designs",
     categoryLabel: "Social Media Designs",
     type: "highlight",
     typeLabel: "Profile Highlight Concept",
-    clientOrBrand: "Green Natura (Highlight Reference)",
-    description: "Modern organic lifestyle creative design concept referenced in Beyond Media's Instagram profile highlights, focusing on fresh aesthetics and mindful wellness.",
+    clientOrBrand: "Green Nature",
+    description: "Modern organic lifestyle creative design concept referenced in Beyond Media 360's Instagram profile highlights, focusing on fresh aesthetics and mindful wellness.",
     challenge: "Translating natural, botanical ethos into crisp modern digital visuals that stand out in crowded feeds.",
     solution: "Harmonious balance of earthy tones with bold Beyond Media contrast, crisp product mockups, and informative carousel layouts.",
     impact: "Refined aesthetic presence that blends wellness authenticity with high commercial appeal.",
-    tags: ["Green Natura", "Organic Branding", "Feed Aesthetic", "Product Showcase"],
+    tags: ["Green Nature", "Organic Branding", "Feed Aesthetic", "Product Showcase"],
     aspectRatio: "square",
     featured: true,
-    colors: ["#2E7D32", "#080808", "#FFFFFF"],
-    previewGradient: "from-emerald-950 via-neutral-900 to-black"
+    colors: ["#C5A44D", "#080808", "#FFFFFF"],
+    previewGradient: "from-[#1c1c1c] via-[#121212] to-black"
   },
   {
     id: "proj-beyond-brand",
@@ -440,33 +440,36 @@ export const portfolioData: PortfolioItem[] = [
 export const clientHighlights: ClientHighlight[] = [
   {
     id: "dps-highlight",
-    name: "DPS",
+    name: "DPS Main Profile",
     category: "Education & Institutional",
-    source: "Instagram Profile Highlight Reference",
+    source: "Instagram Highlight Reference",
+    location: "Verified Institutional Campaign",
     status: "Profile Highlight",
-    summary: "Featured in Beyond Media's official Instagram highlights, representing academic campaigns, admission drives, and institutional promotional materials.",
+    summary: "Featured in Beyond Media 360's official Instagram highlights, representing comprehensive academic campaigns, admission drives, and institutional promotional materials.",
     deliverables: ["Admission Campaign Creatives", "Institutional Social Media", "Event Announcements"],
-    badgeColor: "bg-red-500/10 text-red-400 border-red-500/30"
+    badgeColor: "bg-white/5 text-neutral-200 border-white/10"
   },
   {
-    id: "green-natura-highlight",
-    name: "Green Natura",
+    id: "green-nature-highlight",
+    name: "Green Nature",
     category: "Organic Lifestyle & Wellness",
-    source: "Instagram Profile Highlight Reference",
+    source: "Instagram Highlight Reference",
+    location: "Verified Brand Highlight",
     status: "Profile Highlight",
-    summary: "Featured in Beyond Media's official Instagram highlights, demonstrating organic branding, wellness feed aesthetics, and natural product promotion.",
+    summary: "Featured in Beyond Media 360's official Instagram highlights, demonstrating organic branding, wellness feed aesthetics, and natural product promotion.",
     deliverables: ["Botanical Feed Aesthetic", "Organic Brand Positioning", "Product Highlight Graphics"],
-    badgeColor: "bg-emerald-500/10 text-emerald-400 border-emerald-500/30"
+    badgeColor: "bg-white/5 text-neutral-200 border-white/10"
   },
   {
     id: "client-placeholder-1",
     name: "Your Brand Here",
     category: "Scaleup & Growth Partnership",
     source: "Open Client Slot",
+    location: "Global Client Partnership",
     status: "Sample Showcase",
     summary: "We are actively taking on ambitious businesses ready to scale their branding, content, and performance marketing to the next level.",
     deliverables: ["Complete Brand Identity", "Full-Funnel Paid Ads", "Scalable Growth Strategy"],
-    badgeColor: "bg-gold-500/10 text-brand-gold border-brand-gold/30"
+    badgeColor: "bg-brand-gold/10 text-brand-gold border-brand-gold/30"
   }
 ];
 
@@ -578,7 +581,7 @@ export const teamMembers: TeamMember[] = [
     avatarPlaceholder: "CD",
     expertise: ["Brand Architecture", "Creative Direction", "Campaign Concepting"],
     social: {
-      instagram: "https://www.instagram.com/beyondmedia.inn/",
+      instagram: "https://www.instagram.com/beyondmedia.inn/?hl=en",
       linkedin: "#"
     },
     isPlaceholder: true
@@ -620,7 +623,7 @@ export const teamMembers: TeamMember[] = [
     avatarPlaceholder: "VS",
     expertise: ["Short-Form Video", "Kinetic Subtitles", "Motion Design", "Scriptwriting"],
     social: {
-      instagram: "https://www.instagram.com/beyondmedia.inn/",
+      instagram: "https://www.instagram.com/beyondmedia.inn/?hl=en",
       linkedin: "#"
     },
     isPlaceholder: true
@@ -634,7 +637,7 @@ export const teamMembers: TeamMember[] = [
     avatarPlaceholder: "SM",
     expertise: ["Instagram Growth", "Content Calendars", "Community Relations", "Copywriting"],
     social: {
-      instagram: "https://www.instagram.com/beyondmedia.inn/",
+      instagram: "https://www.instagram.com/beyondmedia.inn/?hl=en",
       linkedin: "#"
     },
     isPlaceholder: true
@@ -643,16 +646,16 @@ export const teamMembers: TeamMember[] = [
 
 export const faqs = [
   {
-    question: "How does Beyond Media differ from other digital marketing agencies?",
-    answer: "Most agencies either focus purely on aesthetics (pretty designs with zero sales strategy) or pure performance (ugly ads that damage brand equity). Beyond Media bridges both: we build bold, world-class branding combined with aggressive performance marketing that actually converts into paying clients."
+    question: "How does Beyond Media 360 differ from other digital marketing agencies?",
+    answer: "Most agencies either focus purely on aesthetics (pretty designs with zero sales strategy) or pure performance (ugly ads that damage brand equity). Beyond Media 360 bridges both: we build bold, world-class branding combined with aggressive performance marketing that actually converts into paying clients."
   },
   {
     question: "How do we get started working together?",
-    answer: "You can click any 'Let's Build Your Brand' or 'WhatsApp Us' button to start an initial conversation. We'll discuss your current business objectives, review your existing assets, and propose a tailored strategy designed specifically for your stage of growth."
+    answer: "You can click any 'Let's Build' or 'WhatsApp Us' button to start an initial conversation. We'll discuss your current business objectives, review your existing assets, and propose a tailored strategy designed specifically for your stage of growth."
   },
   {
     question: "Can I choose individual services, or do I need a full package?",
-    answer: "We offer both! You can engage Beyond Media for specific deliverables (such as a complete brand identity, dedicated video editing retainer, or landing page development) or partner with us for end-to-end full-funnel digital marketing."
+    answer: "We offer both! You can engage Beyond Media 360 for specific deliverables (such as a complete brand identity, dedicated video editing retainer, or landing page development) or partner with us for end-to-end full-service digital marketing."
   },
   {
     question: "What industries do you work with?",

@@ -1,9 +1,9 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { 
-  Instagram, 
-  Linkedin, 
-  Edit3 
+import {
+  Instagram,
+  Linkedin,
+  Edit3
 } from 'lucide-react';
 import { SectionHeading } from '../common/SectionHeading';
 import { teamMembers, agencyConfig } from '../../data/agencyData';
@@ -19,7 +19,7 @@ export const TeamSection: React.FC = () => {
           badge="Leadership & Creative Specialists"
           badgeColor="red"
           title="The Multi-Disciplinary Minds"
-          highlightText="Behind Beyond Media."
+          highlightText="Behind Beyond Media 360."
           subtitle="A five-member core unit of strategists, creative directors, media buyers, and web engineers dedicated to building high-converting brand engines."
         />
 
@@ -48,7 +48,7 @@ export const TeamSection: React.FC = () => {
                 {/* Monogram / Avatar Frame */}
                 <div className="w-full aspect-square rounded-2xl bg-gradient-to-br from-[#1a1a1a] via-[#141414] to-[#0a0a0a] border border-[#282828] group-hover:border-brand-gold/50 transition-colors flex flex-col items-center justify-center p-4 relative overflow-hidden mb-5">
                   <div className="absolute inset-0 bg-grid-pattern opacity-30" />
-                  
+
                   {/* Monogram Symbol */}
                   <div className="relative z-10 w-16 h-16 rounded-full bg-[#080808] border border-brand-gold/40 flex items-center justify-center shadow-gold-glow/20 group-hover:scale-105 transition-transform">
                     <span className="font-display font-black text-lg text-white">

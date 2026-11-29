@@ -6,7 +6,7 @@ import { agencyConfig } from '../../data/agencyData';
 export const WhatsAppFloatingButton: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
 
-  const defaultMsg = encodeURIComponent("Hello Beyond Media! I saw your portfolio and would like to discuss a digital marketing & branding project for my business.");
+  const defaultMsg = encodeURIComponent("Hello Beyond Media 360! I saw your portfolio and would like to discuss a digital marketing & branding project for my business.");
   const whatsappUrl = `https://wa.me/${agencyConfig.whatsappNumber}?text=${defaultMsg}`;
 
   return (
@@ -23,17 +23,21 @@ export const WhatsAppFloatingButton: React.FC = () => {
             <div className="flex items-center justify-between pb-3 border-b border-[#222222]">
               <div className="flex items-center gap-2.5">
                 <div className="relative">
-                  <div className="w-8 h-8 rounded-full bg-brand-red/20 border border-brand-red/50 flex items-center justify-center text-xs font-bold text-white">
-                    BM
+                  <div className="w-9 h-7 rounded-lg bg-[#080808] border border-brand-gold/40 flex items-center justify-center p-1">
+                    <img
+                      src="/images/beyond-media-monogram.png"
+                      alt="BM"
+                      className="h-full w-auto object-contain"
+                    />
                   </div>
                   <span className="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-emerald-500 border-2 border-[#121212]" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold text-white leading-tight">Beyond Media Support</h4>
+                  <h4 className="text-sm font-bold text-white leading-tight">Beyond Media 360</h4>
                   <p className="text-[11px] text-emerald-400 font-medium">Online • Instant WhatsApp Chat</p>
                 </div>
               </div>
-              <button 
+              <button
                 onClick={() => setIsOpen(false)}
                 className="text-neutral-400 hover:text-white transition-colors"
                 aria-label="Close message"
