@@ -13,7 +13,7 @@ import {
  * All agency contact channels, social handles and settings are managed here.
  */
 export const agencyConfig: AgencyConfig = {
-  name: "Beyond Media 360",
+  name: "Beyond Media",
   tagline: "Helping Brands Go Beyond.",
   subTagline: "We build brands, create engaging content and deliver strategic digital marketing solutions that help businesses grow.",
   bio: "Full-Service Digital Marketing Agency",
@@ -297,7 +297,7 @@ export const clientHighlights: ClientHighlight[] = [
     source: "Instagram Highlight Reference",
     location: "Verified Institutional Campaign",
     status: "Profile Highlight",
-    summary: "Featured in Beyond Media 360's official Instagram highlights, representing comprehensive academic campaigns, admission drives, and institutional promotional materials.",
+    summary: "Featured in Beyond Media's official Instagram highlights, representing comprehensive academic campaigns, admission drives, and institutional promotional materials.",
     deliverables: ["Admission Campaign Creatives", "Institutional Social Media", "Event Announcements"],
     badgeColor: "bg-white/5 text-neutral-200 border-white/10"
   },
@@ -308,7 +308,7 @@ export const clientHighlights: ClientHighlight[] = [
     source: "Instagram Highlight Reference",
     location: "Verified Brand Highlight",
     status: "Profile Highlight",
-    summary: "Featured in Beyond Media 360's official Instagram highlights, demonstrating organic branding, wellness feed aesthetics, and natural product promotion.",
+    summary: "Featured in Beyond Media's official Instagram highlights, demonstrating organic branding, wellness feed aesthetics, and natural product promotion.",
     deliverables: ["Botanical Feed Aesthetic", "Organic Brand Positioning", "Product Highlight Graphics"],
     badgeColor: "bg-white/5 text-neutral-200 border-white/10"
   },
@@ -498,8 +498,8 @@ export const teamMembers: TeamMember[] = [
 
 export const faqs = [
   {
-    question: "How does Beyond Media 360 differ from other digital marketing agencies?",
-    answer: "Most agencies either focus purely on aesthetics (pretty designs with zero sales strategy) or pure performance (ugly ads that damage brand equity). Beyond Media 360 bridges both: we build bold, world-class branding combined with aggressive performance marketing that actually converts into paying clients."
+    question: "How does Beyond Media differ from other digital marketing agencies?",
+    answer: "Most agencies either focus purely on aesthetics (pretty designs with zero sales strategy) or pure performance (ugly ads that damage brand equity). Beyond Media bridges both: we build bold, world-class branding combined with aggressive performance marketing that actually converts into paying clients."
   },
   {
     question: "How do we get started working together?",
@@ -507,7 +507,7 @@ export const faqs = [
   },
   {
     question: "Can I choose individual services, or do I need a full package?",
-    answer: "We offer both! You can engage Beyond Media 360 for specific deliverables (such as a complete brand identity, dedicated video editing retainer, or landing page development) or partner with us for end-to-end full-service digital marketing."
+    answer: "We offer both! You can engage Beyond Media for specific deliverables (such as a complete brand identity, dedicated video editing retainer, or landing page development) or partner with us for end-to-end full-service digital marketing."
   },
   {
     question: "What industries do you work with?",

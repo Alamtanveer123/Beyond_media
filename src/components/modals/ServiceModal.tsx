@@ -46,7 +46,7 @@ export const ServiceModal: React.FC<ServiceModalProps> = ({
   };
 
   const whatsappMsg = encodeURIComponent(
-    `Hello Beyond Media 360! I'm interested in your "${service.name}" service. Let's discuss pricing and details.`
+    `Hello Beyond Media! I'm interested in your "${service.name}" service. Let's discuss pricing and details.`
   );
 
   return (

@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
-  ArrowUpRight,
   Sparkles,
   ChevronRight,
   Flame,
@@ -83,12 +82,12 @@ export const Hero: React.FC<HeroProps> = ({ onExploreServices, onOpenConsultatio
         </div>
 
         {/* Central Kinetic Headline */}
-        <div className="text-center max-w-5xl mx-auto">
+        <div className="text-center max-w-7xl mx-auto">
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.15 }}
-            className="font-display font-black text-3xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl text-white tracking-tight leading-[1.1] sm:whitespace-nowrap"
+            className="font-display font-black text-[14px] sm:text-2xl md:text-[2.05rem] lg:text-[2.65rem] xl:text-[3.45rem] text-white tracking-tight leading-[1.1] whitespace-nowrap"
           >
             Helping Brands{' '}
             <span className="relative inline-block mt-1 sm:mt-0">
@@ -127,7 +126,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreServices, onOpenConsultatio
               className="w-full sm:w-auto px-8 py-4 rounded-2xl bg-brand-red hover:bg-brand-red-hover text-white text-base font-extrabold tracking-wide flex items-center justify-center gap-2.5 shadow-red-glow hover:shadow-red-glow-lg transition-all duration-300 group uppercase"
             >
               <span>Let's Build</span>
-              <ArrowUpRight className="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+              <img src="/images/beyond-media-monogram.png" alt="" aria-hidden="true" className="h-5 w-5 object-contain transition-transform group-hover:scale-110" />
             </button>
 
             <button
@@ -147,35 +146,36 @@ export const Hero: React.FC<HeroProps> = ({ onExploreServices, onOpenConsultatio
           transition={{ duration: 0.9, delay: 0.6 }}
           className="my-12 sm:my-16 max-w-3xl mx-auto"
         >
-          <div className="relative p-5 sm:p-7 rounded-3xl bg-surface/80 border border-surface-border shadow-2xl backdrop-blur-xl overflow-hidden flex flex-col sm:flex-row items-center justify-between gap-5 sm:gap-6">
-            <div className="flex items-center gap-4 w-full sm:w-auto">
+          <div className="relative p-5 sm:p-7 rounded-3xl bg-surface/80 border border-surface-border shadow-2xl backdrop-blur-xl overflow-hidden">
+            <div className="flex flex-col items-start sm:flex-row sm:items-center">
+              <div className="flex w-full min-w-0 items-center gap-3 sm:gap-4">
               <div className="relative w-20 h-14 sm:w-24 sm:h-16 rounded-2xl bg-[#080808] border border-brand-gold/40 p-2 shadow-gold-glow/20 flex items-center justify-center shrink-0">
                 <img
                   src="/images/beyond-media-monogram.png"
-                  alt="Beyond Media 360 Golden Monogram"
+                  alt="Beyond Media monogram"
                   className="h-full w-auto object-contain drop-shadow-[0_0_10px_rgba(197,164,77,0.4)]"
                 />
               </div>
 
-              <div>
-                <div className="flex flex-wrap sm:flex-nowrap items-center gap-2">
-                  <h3 className="text-lg sm:text-xl font-display font-extrabold text-white whitespace-nowrap">
-                    BEYOND MEDIA <span className="text-brand-red">360</span>
-                  </h3>
-                  <span className="px-2.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-brand-gold/15 text-brand-gold border border-brand-gold/30 whitespace-nowrap">
-                    Official Identity
-                  </span>
+                <div className="min-w-0">
+                  <div className="flex items-center gap-2">
+                    <h3 className="text-base sm:text-xl font-display font-extrabold text-white whitespace-nowrap">
+                      BEYOND MEDIA
+                    </h3>
+                  </div>
+                  <p className="text-[11px] sm:text-sm text-neutral-400 mt-1">
+                    Full-Service Digital Marketing Agency • Branding • Content • Performance Marketing
+                  </p>
+                  <div className="mt-2 flex flex-wrap items-center gap-2">
+                    <span className="px-2 py-1 sm:px-2.5 rounded text-[9px] sm:text-[10px] font-bold uppercase tracking-wider bg-brand-gold/15 text-brand-gold border border-brand-gold/30 whitespace-nowrap">
+                      Official Identity
+                    </span>
+                    <span className="inline-flex items-center gap-1.5 px-2 py-1 sm:px-3 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-[10px] sm:text-xs font-semibold whitespace-nowrap">
+                      <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" />
+                      <span>Accepting New Clients</span>
+                    </span>
+                  </div>
                 </div>
-                <p className="text-xs sm:text-sm text-neutral-400 mt-1">
-                  Full-Service Digital Marketing Agency • Branding • Content • Performance Marketing
-                </p>
-              </div>
-            </div>
-
-            <div className="w-full sm:w-auto flex items-center justify-start sm:justify-end shrink-0">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-semibold whitespace-nowrap">
-                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" />
-                <span>Accepting New Clients</span>
               </div>
             </div>
           </div>
@@ -222,7 +222,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreServices, onOpenConsultatio
                 Tailored Solutions For Your Industry
               </div>
               <h3 className="text-lg sm:text-xl font-display font-bold text-white">
-                How Beyond Media 360 Scales Your Specific Business:
+                How Beyond Media Scales Your Specific Business:
               </h3>
             </div>
             <span className="text-xs text-neutral-400">

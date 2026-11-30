@@ -51,7 +51,7 @@ export const Logo: React.FC<LogoProps> = ({
       >
         <img
           src="/images/beyond-media-monogram.png"
-          alt="Beyond Media 360 Golden Monogram"
+          alt="Beyond Media monogram"
           className={`${currentSize.img} w-auto object-contain drop-shadow-[0_0_12px_rgba(197,164,77,0.35)] group-hover:drop-shadow-[0_0_16px_rgba(229,9,32,0.4)] transition-all duration-300`}
           loading="eager"
         />
@@ -67,13 +67,9 @@ export const Logo: React.FC<LogoProps> = ({
             <span className={`font-display font-extrabold tracking-wider text-white ${currentSize.text}`}>
               MEDIA
             </span>
-            {/* Clean typographic 360 badge/element */}
-            <span className={`font-display font-black tracking-tight text-brand-red ml-0.5 drop-shadow-[0_0_10px_rgba(229,9,32,0.4)] ${currentSize.text}`}>
-              360
-            </span>
           </div>
 
-          <span className={`font-sans tracking-[0.18em] sm:tracking-[0.22em] text-neutral-400 uppercase font-semibold ${currentSize.sub} mt-0.5 sm:mt-1 group-hover:text-brand-gold transition-colors duration-300 whitespace-nowrap`}>
+          <span className={`hidden sm:block font-sans tracking-[0.18em] sm:tracking-[0.22em] text-neutral-400 uppercase font-semibold ${currentSize.sub} mt-0.5 sm:mt-1 group-hover:text-brand-gold transition-colors duration-300 whitespace-nowrap`}>
             Full-Service Digital Marketing Agency
           </span>
         </div>

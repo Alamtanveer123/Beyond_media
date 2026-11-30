@@ -3,6 +3,7 @@ import { Navbar } from './components/common/Navbar';
 import { Footer } from './components/common/Footer';
 import { WhatsAppFloatingButton } from './components/common/WhatsAppFloatingButton';
 import { Hero } from './components/sections/Hero';
+import { ClientMarquee } from './components/sections/ClientMarquee';
 import { About } from './components/sections/About';
 import { ServicesSection } from './components/sections/ServicesSection';
 import { WhyBeyondMedia } from './components/sections/WhyBeyondMedia';
@@ -45,6 +46,8 @@ export const App: React.FC = () => {
           onExploreServices={scrollToServices}
           onOpenConsultation={() => scrollToContact()}
         />
+
+        <ClientMarquee />
 
         {/* 2. About Section */}
         <About

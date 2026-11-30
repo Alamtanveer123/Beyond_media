@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, ArrowUpRight, MessageCircle, Instagram } from 'lucide-react';
+import { Menu, X, MessageCircle, Instagram } from 'lucide-react';
 import { Logo } from './Logo';
 import { agencyConfig } from '../../data/agencyData';
 
@@ -71,7 +71,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
               >
                 <span className="relative z-10 flex items-center gap-1.5 whitespace-nowrap">
                   LET'S BUILD
-                  <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                  <img src="/images/beyond-media-monogram.png" alt="" aria-hidden="true" className="h-4 w-4 object-contain transition-transform group-hover:scale-110" />
                 </span>
                 <span className="absolute inset-0 bg-gradient-to-r from-red-600 to-amber-600 opacity-0 group-hover:opacity-100 transition-opacity" />
               </button>
@@ -119,12 +119,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenConsultation }) => {
                   className="w-full py-3 rounded-xl bg-brand-red text-white text-sm font-bold tracking-wider uppercase flex items-center justify-center gap-2 shadow-red-glow"
                 >
                   LET'S BUILD
-                  <ArrowUpRight className="w-4 h-4" />
+                  <img src="/images/beyond-media-monogram.png" alt="" aria-hidden="true" className="h-4 w-4 object-contain" />
                 </button>
 
                 <div className="grid grid-cols-2 gap-2 pt-1">
                   <a
-                    href={`https://wa.me/${agencyConfig.whatsappNumber}?text=${encodeURIComponent("Hello Beyond Media 360, I'd like to discuss a project.")}`}
+                    href={`https://wa.me/${agencyConfig.whatsappNumber}?text=${encodeURIComponent("Hello Beyond Media, I'd like to discuss a project.")}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="py-2.5 px-3 rounded-xl bg-surface-light border border-surface-border text-neutral-200 text-xs font-semibold flex items-center justify-center gap-1.5"

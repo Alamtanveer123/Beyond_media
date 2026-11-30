@@ -25,7 +25,7 @@ export const Footer: React.FC = () => {
   ];
 
   const quickLinks = [
-    { name: 'About Beyond Media 360', href: '#about' },
+    { name: 'About Beyond Media', href: '#about' },
     { name: 'Why Choose Us', href: '#why-us' },
     { name: 'Our 5-Step Process', href: '#process' },
     { name: 'Contact & Inquiry', href: '#contact' },
@@ -45,7 +45,7 @@ export const Footer: React.FC = () => {
               "{agencyConfig.tagline}"
             </p>
             <p className="text-neutral-400 text-xs sm:text-sm leading-relaxed max-w-md">
-              Beyond Media 360 is a full-service digital marketing agency dedicated to turning ambitious businesses into high-converting market leaders through bespoke branding, viral content, and high-ROI performance marketing.
+              Beyond Media is a full-service digital marketing agency dedicated to turning ambitious businesses into high-converting market leaders through bespoke branding, viral content, and high-ROI performance marketing.
             </p>
 
             <div className="flex items-center gap-3 pt-2">
@@ -178,7 +178,7 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Credits & Copyright */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-neutral-400 gap-4">
-          <p>© {currentYear} Beyond Media 360. All rights reserved. Helping Brands Go Beyond.</p>
+          <p>© {currentYear} Beyond Media. All rights reserved. Helping Brands Go Beyond.</p>
           <div className="flex items-center gap-4">
             <span>Full-Service Digital Marketing Agency • Branding • Content • Performance Marketing</span>
             <span className="hidden sm:inline">•</span>

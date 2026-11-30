@@ -52,11 +52,11 @@ export const About: React.FC<AboutProps> = ({ onOpenConsultation }) => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <SectionHeading
-          badge="About Beyond Media 360"
+          badge="About Beyond Media"
           badgeColor="red"
           title="Engineered For Brands Ready To"
           highlightText="Break The Mold."
-          subtitle="Beyond Media 360 is a full-service digital marketing agency built on one core conviction: great creative and ruthless performance marketing must work together."
+          subtitle="Beyond Media is a full-service digital marketing agency built on one core conviction: great creative and ruthless performance marketing must work together."
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-8 sm:mb-10">
@@ -78,7 +78,7 @@ export const About: React.FC<AboutProps> = ({ onOpenConsultation }) => {
             </p>
 
             <p>
-              At <strong className="text-white">Beyond Media 360</strong>, we bridge the gap between creative artistry and commercial conversion. Rooted in our visual identity of Matte Black, Bold Red, and Refined Gold, our creative studio delivers scroll-stopping content while our performance team builds scalable client acquisition funnels.
+              At <strong className="text-white">Beyond Media</strong>, we bridge the gap between creative artistry and commercial conversion. Rooted in our visual identity of Matte Black, Bold Red, and Refined Gold, our creative studio delivers scroll-stopping content while our performance team builds scalable client acquisition funnels.
             </p>
 
             {/* Instagram Reference Pill Box */}
