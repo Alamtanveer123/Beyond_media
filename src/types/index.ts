@@ -25,34 +25,6 @@ export interface ServiceItem {
   badge?: string;
 }
 
-export type ProjectCategory =
-  | 'All'
-  | 'Social Media Designs'
-  | 'Promotional Creatives'
-  | 'Branding'
-  | 'Video Editing'
-  | 'Advertising Campaigns'
-  | 'Website Projects';
-
-export interface PortfolioItem {
-  id: string;
-  title: string;
-  category: ProjectCategory;
-  categoryLabel: string;
-  type: 'concept' | 'highlight' | 'sample';
-  typeLabel: string;
-  clientOrBrand: string;
-  description: string;
-  challenge?: string;
-  solution?: string;
-  impact?: string;
-  tags: string[];
-  aspectRatio?: 'square' | 'wide' | 'tall';
-  featured: boolean;
-  colors: string[];
-  previewGradient: string;
-}
-
 export interface ClientHighlight {
   id: string;
   name: string;

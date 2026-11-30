@@ -25,12 +25,9 @@ export const Footer: React.FC = () => {
   ];
 
   const quickLinks = [
-    { name: 'About Beyond Media', href: '#about' },
-    { name: 'Portfolio & Work', href: '#work' },
-    { name: 'Client Highlights', href: '#highlights' },
-    { name: 'Our 5-Step Process', href: '#process' },
+    { name: 'About Beyond Media 360', href: '#about' },
     { name: 'Why Choose Us', href: '#why-us' },
-    { name: 'Leadership & Team', href: '#team' },
+    { name: 'Our 5-Step Process', href: '#process' },
     { name: 'Contact & Inquiry', href: '#contact' },
   ];
 

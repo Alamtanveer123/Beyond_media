@@ -6,7 +6,7 @@ import { agencyConfig } from '../../data/agencyData';
 export const WhatsAppFloatingButton: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
 
-  const defaultMsg = encodeURIComponent("Hello Beyond Media 360! I saw your portfolio and would like to discuss a digital marketing & branding project for my business.");
+  const defaultMsg = encodeURIComponent("Hello Beyond Media 360! I would like to discuss a digital marketing & branding project for my business.");
   const whatsappUrl = `https://wa.me/${agencyConfig.whatsappNumber}?text=${defaultMsg}`;
 
   return (

@@ -5,20 +5,15 @@ import { WhatsAppFloatingButton } from './components/common/WhatsAppFloatingButt
 import { Hero } from './components/sections/Hero';
 import { About } from './components/sections/About';
 import { ServicesSection } from './components/sections/ServicesSection';
-import { PortfolioSection } from './components/sections/PortfolioSection';
-import { ClientHighlightsSection } from './components/sections/ClientHighlightsSection';
 import { WhyBeyondMedia } from './components/sections/WhyBeyondMedia';
 import { ProcessSection } from './components/sections/ProcessSection';
-import { TeamSection } from './components/sections/TeamSection';
 import { FAQSection } from './components/sections/FAQSection';
 import { ContactSection } from './components/sections/ContactSection';
 import { ServiceModal } from './components/modals/ServiceModal';
-import { PortfolioModal } from './components/modals/PortfolioModal';
-import { ServiceItem, PortfolioItem } from './types';
+import { ServiceItem } from './types';
 
 export const App: React.FC = () => {
   const [selectedService, setSelectedService] = useState<ServiceItem | null>(null);
-  const [selectedProject, setSelectedProject] = useState<PortfolioItem | null>(null);
   const [prefilledInquiry, setPrefilledInquiry] = useState<string>('');
 
   const scrollToContact = (serviceName?: string) => {
@@ -31,10 +26,10 @@ export const App: React.FC = () => {
     }
   };
 
-  const scrollToWork = () => {
-    const workElement = document.getElementById('work');
-    if (workElement) {
-      workElement.scrollIntoView({ behavior: 'smooth' });
+  const scrollToServices = () => {
+    const servicesElement = document.getElementById('services');
+    if (servicesElement) {
+      servicesElement.scrollIntoView({ behavior: 'smooth' });
     }
   };
 
@@ -47,7 +42,7 @@ export const App: React.FC = () => {
       <main>
         {/* 1. Hero Section */}
         <Hero
-          onExploreWork={scrollToWork}
+          onExploreServices={scrollToServices}
           onOpenConsultation={() => scrollToContact()}
         />
 
@@ -62,32 +57,18 @@ export const App: React.FC = () => {
           onInquireDirect={(svcName) => scrollToContact(svcName)}
         />
 
-        {/* 4. Curated Portfolio & Creative Gallery */}
-        <PortfolioSection
-          onSelectItem={(item) => setSelectedProject(item)}
-          onInquireDirect={(projectName) => scrollToContact(projectName)}
-        />
-
-        {/* 5. Client & Project Highlights (DPS Main Profile & Green Nature) */}
-        <ClientHighlightsSection
-          onOpenConsultation={() => scrollToContact()}
-        />
-
-        {/* 6. Why Choose Beyond Media (6 Core Pillars) */}
+        {/* 4. Why Choose Beyond Media 360 (6 Core Pillars) */}
         <WhyBeyondMedia
           onOpenConsultation={() => scrollToContact()}
         />
 
-        {/* 7. Our 5-Step Process (Discover, Strategize, Create, Execute, Analyze) */}
+        {/* 5. Our 5-Step Process (Discover, Strategize, Create, Execute, Analyze) */}
         <ProcessSection />
 
-        {/* 8. 5-Member Core Team */}
-        <TeamSection />
-
-        {/* 9. FAQ Section */}
+        {/* 6. FAQ Section */}
         <FAQSection />
 
-        {/* 10. Contact & Lead Generation Section */}
+        {/* 7. Contact & Lead Generation Section */}
         <ContactSection prefilledService={prefilledInquiry} />
       </main>
 
@@ -102,13 +83,6 @@ export const App: React.FC = () => {
         service={selectedService}
         onClose={() => setSelectedService(null)}
         onSelectForInquiry={(svcName) => scrollToContact(svcName)}
-      />
-
-      {/* Portfolio Item Detail Modal */}
-      <PortfolioModal
-        item={selectedProject}
-        onClose={() => setSelectedProject(null)}
-        onSelectForInquiry={(projectName) => scrollToContact(projectName)}
       />
     </div>
   );

@@ -17,11 +17,11 @@ import {
 import { agencyConfig, agencyStats, targetAudiences } from '../../data/agencyData';
 
 interface HeroProps {
-  onExploreWork: () => void;
+  onExploreServices: () => void;
   onOpenConsultation: () => void;
 }
 
-export const Hero: React.FC<HeroProps> = ({ onExploreWork, onOpenConsultation }) => {
+export const Hero: React.FC<HeroProps> = ({ onExploreServices, onOpenConsultation }) => {
   const [selectedAudience, setSelectedAudience] = useState(targetAudiences[0]);
 
   const audienceIcons: Record<string, React.ReactNode> = {
@@ -131,11 +131,11 @@ export const Hero: React.FC<HeroProps> = ({ onExploreWork, onOpenConsultation })
             </button>
 
             <button
-              onClick={onExploreWork}
+              onClick={onExploreServices}
               className="w-full sm:w-auto px-8 py-4 rounded-2xl bg-[#141414] hover:bg-[#1a1a1a] border border-[#2b2b2b] hover:border-brand-gold/60 text-white text-base font-bold tracking-wide flex items-center justify-center gap-2.5 transition-all duration-300 group"
             >
               <Sparkles className="w-4 h-4 text-brand-gold group-hover:rotate-12 transition-transform" />
-              <span>Explore Our Work</span>
+              <span>Explore Services</span>
             </button>
           </motion.div>
         </div>
